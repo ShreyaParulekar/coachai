@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #000000;
+  --color-surface: #0d0d0d;
+  --color-surface-translucent: #0d0d0dcc;
+  --color-surface-deep: #0a0a0a;
+  --color-border: #222222;
+  --color-border-soft: #ffffff1a;
+  --color-border-faint: #ffffff0d;
+  --color-fg: #ffffff;
+  --color-fg-strong: #ffffffe6;
+  --color-fg-soft: #ffffffbf;
+  --color-muted: #999999;
+  --color-subtle: #cccccc;
+  --color-brand: #814ac8;
+  --color-brand-hover: #9259d9;
+  --color-accent: #df7afe;
+  --color-offwhite: #fbfafc;
+
+  --font-sans: var(--font-figtree), "Figtree", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-card: 8px;
+  --radius-icon: 4px;
+  --radius-panel: 12px;
+
+  --shadow-button: 0 2px 4px 0 rgb(0 0 0 / 0.1), 0 1px 0 0 rgb(0 0 0 / 0.05), 0 0 0 1px rgb(255 255 255 / 0.15);
+
+  --animate-fade-up: fade-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@utility glow-bottom {
+  background: radial-gradient(50% 50% at 50% 100%, rgb(129 74 200 / 0.3) 0%, rgb(0 0 0 / 0) 100%);
+}
+
+@utility glow-corner {
+  background: radial-gradient(50% 75% at 98.9% 100%, #814ac84d 0%, var(--color-surface-translucent) 100%);
+}
+
+@utility glow-diagonal {
+  background: linear-gradient(149deg, #814ac866 0%, var(--color-surface-translucent) 100%);
+}
+
+@utility text-gradient-brand {
+  background: linear-gradient(141deg, var(--color-accent) 0%, var(--color-brand) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: var(--color-brand);
+    color: var(--color-fg);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

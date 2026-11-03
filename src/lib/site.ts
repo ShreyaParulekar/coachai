@@ -1,9 +1,17 @@
+const DEFAULT_SITE_URL = "http://localhost:3000";
+
+/** Trims whitespace and trailing slashes so paths can be appended safely. */
+export function normalizeSiteUrl(raw: string | undefined): string {
+  const value = raw?.trim().replace(/\/+$/, "");
+  return value ? value : DEFAULT_SITE_URL;
+}
+
 export const siteConfig = {
   name: "Coach AI",
   tagline: "AI Career Guidance for Students",
   description:
     "Coach AI helps students explore career paths, identify skill gaps, understand industries and plan for Indian entrance exams using verified information and AI-assisted guidance.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  url: normalizeSiteUrl(process.env.NEXT_PUBLIC_SITE_URL),
   author: "Shreya Parulekar",
 } as const;
 
@@ -28,3 +36,10 @@ export const footerCompany: NavItem[] = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
 ];
+
+/** Joins a site-relative path onto the configured site URL. */
+export function absoluteUrl(path: string, base: string = siteConfig.url): string {
+  const root = normalizeSiteUrl(base);
+  if (path === "/" || path === "") return root;
+  return `${root}/${path.replace(/^\/+/, "")}`;
+}

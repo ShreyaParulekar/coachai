@@ -3,12 +3,13 @@ import { z } from "zod";
 type EnvSource = Record<string, string | undefined>;
 
 /** Blank values (e.g. `KEY=` copied from `.env.example`) mean "not configured". */
-const optional = <T extends z.ZodType>(schema: T) =>
-  z.preprocess((value) => (typeof value === "string" && value.trim() === "" ? undefined : value), schema.optional());
+const blankToUndefined = (value: unknown) => (typeof value === "string" && value.trim() === "" ? undefined : value);
+
+const optional = <T extends z.ZodType>(schema: T) => z.preprocess(blankToUndefined, schema.optional());
 
 /** Server-only environment. Import only from server code (route handlers, server actions). */
 export const serverSchema = z.object({
-  AI_PROVIDER: optional(z.enum(["gemini", "groq", "openrouter", "openai"])).default("gemini"),
+  AI_PROVIDER: z.preprocess(blankToUndefined, z.enum(["gemini", "groq", "openrouter", "openai"]).default("gemini")),
   AI_MODEL: optional(z.string()),
   GEMINI_API_KEY: optional(z.string()),
   GROQ_API_KEY: optional(z.string()),

@@ -38,7 +38,7 @@ export function Navbar() {
       >
         <Logo />
 
-        <ul className="hidden items-center gap-1 md:flex">
+        <ul className="hidden items-center gap-1 whitespace-nowrap lg:flex">
           {mainNav.map((item) => (
             <li key={item.href}>
               <Link
@@ -62,7 +62,7 @@ export function Navbar() {
 
         <button
           type="button"
-          className="relative -mr-2 flex size-11 items-center justify-center rounded-card md:hidden"
+          className="relative -mr-2 flex size-11 items-center justify-center rounded-card lg:hidden"
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
           aria-controls="mobile-menu"
@@ -94,7 +94,7 @@ export function Navbar() {
       <div
         id="mobile-menu"
         hidden={!open}
-        className="fixed inset-x-0 top-16 h-[calc(100dvh-4rem)] overflow-y-auto border-t border-border bg-bg px-5 pt-4 pb-10 md:hidden"
+        className="fixed inset-x-0 top-16 h-[calc(100dvh-4rem)] overflow-y-auto border-t border-border bg-bg px-5 pt-4 pb-10 lg:hidden"
       >
         <ul className="flex flex-col">
           {mainNav.map((item) => (

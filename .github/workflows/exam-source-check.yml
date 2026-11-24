@@ -20,10 +20,15 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 24 # native TypeScript type-stripping for scripts/exams/check_sources.ts
+          cache: npm
+      # scripts/exams/check_sources.ts dynamically imports @supabase/supabase-js
+      # on the --supabase path — dependencies must be installed first.
+      - name: Install dependencies
+        run: npm ci
       - name: Check official exam sources
         env:
           NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
@@ -38,9 +43,15 @@ jobs:
       - name: Summarize
         if: always()
         run: |
+          if [ ! -f exam-source-check.json ]; then
+            echo "## Exam source check" >> "$GITHUB_STEP_SUMMARY"
+            echo "**No report produced** — the check step failed before writing exam-source-check.json. See the 'Check official exam sources' step log for the real error." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
           node -e "const r=require('./exam-source-check.json');console.log('## Exam source check');console.log(JSON.stringify(r.counts));for(const x of r.results.filter(x=>x.result!=='ok'))console.log('- '+x.result+': '+x.sourceId+' '+x.url+(x.note?' ('+x.note+')':''))" >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: exam-source-check
           path: exam-source-check.json
+          if-no-files-found: warn

@@ -20,3 +20,11 @@ next-env.d.ts
 *.pem
 *.log
 .vercel
+
+# exam source monitor local state
+scripts/exams/.source-check-state.json
+
+# local scratch data
+.tmp-data/
+nul
+supabase/.temp/

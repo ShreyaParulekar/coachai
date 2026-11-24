@@ -1,0 +1,46 @@
+name: Exam source check
+
+# Weekly reachability/content check for official Entrance Roadmap sources.
+# Writes results to public.exam_source_checks when the Supabase secrets are
+# configured; always uploads the JSON report as an artifact. This is a
+# monitoring signal only — it never modifies exam data. A human reviews
+# 'changed'/'broken' results and updates src/data/exams.ts manually.
+#
+# Optional repo secrets (Settings → Secrets → Actions):
+#   NEXT_PUBLIC_SUPABASE_URL      — project URL
+#   SUPABASE_SERVICE_ROLE_KEY     — service role (server-side only, never NEXT_PUBLIC_)
+# Without them the check still runs and the report is uploaded as an artifact.
+
+on:
+  schedule:
+    - cron: "23 4 * * 3" # Wednesdays 04:23 UTC
+  workflow_dispatch: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24 # native TypeScript type-stripping for scripts/exams/check_sources.ts
+      - name: Check official exam sources
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          if [ -n "$NEXT_PUBLIC_SUPABASE_URL" ] && [ -n "$SUPABASE_SERVICE_ROLE_KEY" ]; then
+            node scripts/exams/check_sources.ts --supabase --out exam-source-check.json
+          else
+            echo "Supabase secrets not configured — running without DB persistence."
+            node scripts/exams/check_sources.ts --out exam-source-check.json
+          fi
+      - name: Summarize
+        if: always()
+        run: |
+          node -e "const r=require('./exam-source-check.json');console.log('## Exam source check');console.log(JSON.stringify(r.counts));for(const x of r.results.filter(x=>x.result!=='ok'))console.log('- '+x.result+': '+x.sourceId+' '+x.url+(x.note?' ('+x.note+')':''))" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exam-source-check
+          path: exam-source-check.json

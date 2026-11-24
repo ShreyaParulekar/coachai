@@ -16,6 +16,7 @@ export const serverSchema = z.object({
   OPENROUTER_API_KEY: optional(z.string()),
   OPENAI_API_KEY: optional(z.string()),
   SUPABASE_SERVICE_ROLE_KEY: optional(z.string()),
+  MARKET_IMPORT_KEY: optional(z.string()),
 });
 
 export const publicSchema = z.object({

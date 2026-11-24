@@ -1,0 +1,36 @@
+name: Market data refresh
+
+# Scheduled refresh for the Industry Insights market dataset.
+# Calls the idempotent import endpoint on the deployed app. Requires repo
+# secrets: MARKET_REFRESH_URL (e.g. https://<deployment>/api/industry-insights/market/import)
+# and MARKET_IMPORT_KEY (must match the server's MARKET_IMPORT_KEY env var).
+#
+# STATUS: configuration provided, NOT yet verified — it only works once the
+# secrets above are configured and the target deployment is live. Until then
+# refresh manually with:
+#   curl -X POST "$MARKET_REFRESH_URL" -H "x-market-import-key: $MARKET_IMPORT_KEY"
+# Datasets are annual/static snapshots; weekly cadence is ample. The import is
+# idempotent (deterministic record ids) and safe to re-run.
+
+on:
+  schedule:
+    - cron: "17 3 * * 1" # Mondays 03:17 UTC
+  workflow_dispatch: {}
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger market import
+        env:
+          MARKET_REFRESH_URL: ${{ secrets.MARKET_REFRESH_URL }}
+          MARKET_IMPORT_KEY: ${{ secrets.MARKET_IMPORT_KEY }}
+        run: |
+          if [ -z "$MARKET_REFRESH_URL" ] || [ -z "$MARKET_IMPORT_KEY" ]; then
+            echo "Secrets MARKET_REFRESH_URL / MARKET_IMPORT_KEY not configured — skipping."
+            exit 0
+          fi
+          code=$(curl -s -o /tmp/import.json -w "%{http_code}" -X POST "$MARKET_REFRESH_URL" \
+            -H "x-market-import-key: $MARKET_IMPORT_KEY" -H "Content-Type: application/json")
+          cat /tmp/import.json
+          test "$code" = "200"

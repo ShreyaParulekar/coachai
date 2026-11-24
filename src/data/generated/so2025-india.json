@@ -1,0 +1,2344 @@
+{
+  "n_india_pro_employed": 1512,
+  "n_global_pro_employed_excl_india": 27262,
+  "dumbbell": [
+    {
+      "role": "Developer, full-stack",
+      "band": "0-2",
+      "india_median_usd": 5812,
+      "global_median_usd": 35437,
+      "n_india": 57,
+      "n_global": 444
+    },
+    {
+      "role": "Developer, full-stack",
+      "band": "3-7",
+      "india_median_usd": 14588,
+      "global_median_usd": 56558,
+      "n_india": 124,
+      "n_global": 1615
+    },
+    {
+      "role": "Developer, full-stack",
+      "band": "8-14",
+      "india_median_usd": 30222,
+      "global_median_usd": 87011,
+      "n_india": 71,
+      "n_global": 1600
+    },
+    {
+      "role": "Developer, back-end",
+      "band": "0-2",
+      "india_median_usd": 7846,
+      "global_median_usd": 32484,
+      "n_india": 36,
+      "n_global": 184
+    },
+    {
+      "role": "Developer, back-end",
+      "band": "3-7",
+      "india_median_usd": 17436,
+      "global_median_usd": 58007,
+      "n_india": 73,
+      "n_global": 822
+    },
+    {
+      "role": "Developer, back-end",
+      "band": "8-14",
+      "india_median_usd": 40684,
+      "global_median_usd": 90000,
+      "n_india": 57,
+      "n_global": 1020
+    },
+    {
+      "role": "Developer, front-end",
+      "band": "3-7",
+      "india_median_usd": 11915,
+      "global_median_usd": 49561,
+      "n_india": 22,
+      "n_global": 258
+    },
+    {
+      "role": "Developer, front-end",
+      "band": "8-14",
+      "india_median_usd": 38359,
+      "global_median_usd": 81590,
+      "n_india": 21,
+      "n_global": 279
+    },
+    {
+      "role": "Developer, mobile",
+      "band": "3-7",
+      "india_median_usd": 10462,
+      "global_median_usd": 39445,
+      "n_india": 23,
+      "n_global": 160
+    },
+    {
+      "role": "Architect, software or solutions",
+      "band": "8-14",
+      "india_median_usd": 44171,
+      "global_median_usd": 92812,
+      "n_india": 22,
+      "n_global": 267
+    }
+  ],
+  "box_inr": [
+    {
+      "band": "0-2",
+      "n": 152,
+      "p5": 222000,
+      "q1": 400000,
+      "median": 600000,
+      "q3": 1000000,
+      "p95": 2500000
+    },
+    {
+      "band": "3-7",
+      "n": 311,
+      "p5": 330000,
+      "q1": 768500,
+      "median": 1300000,
+      "q3": 2400000,
+      "p95": 5250000
+    },
+    {
+      "band": "8-14",
+      "n": 239,
+      "p5": 600000,
+      "q1": 1925000,
+      "median": 3200000,
+      "q3": 4650000,
+      "p95": 9099999
+    },
+    {
+      "band": "15+",
+      "n": 76,
+      "p5": 510000,
+      "q1": 3150000,
+      "median": 4586720,
+      "q3": 6000000,
+      "p95": 15500000
+    }
+  ],
+  "skills": {
+    "LanguageHaveWorkedWith": {
+      "n_answered": 1243,
+      "items": [
+        {
+          "name": "JavaScript",
+          "count": 855,
+          "pct": 68.8
+        },
+        {
+          "name": "HTML/CSS",
+          "count": 698,
+          "pct": 56.2
+        },
+        {
+          "name": "SQL",
+          "count": 693,
+          "pct": 55.8
+        },
+        {
+          "name": "Python",
+          "count": 635,
+          "pct": 51.1
+        },
+        {
+          "name": "TypeScript",
+          "count": 554,
+          "pct": 44.6
+        },
+        {
+          "name": "Java",
+          "count": 464,
+          "pct": 37.3
+        },
+        {
+          "name": "Bash/Shell (all shells)",
+          "count": 381,
+          "pct": 30.7
+        },
+        {
+          "name": "C++",
+          "count": 250,
+          "pct": 20.1
+        },
+        {
+          "name": "C#",
+          "count": 224,
+          "pct": 18.0
+        },
+        {
+          "name": "PHP",
+          "count": 210,
+          "pct": 16.9
+        },
+        {
+          "name": "C",
+          "count": 201,
+          "pct": 16.2
+        },
+        {
+          "name": "Go",
+          "count": 190,
+          "pct": 15.3
+        },
+        {
+          "name": "PowerShell",
+          "count": 180,
+          "pct": 14.5
+        },
+        {
+          "name": "Kotlin",
+          "count": 144,
+          "pct": 11.6
+        },
+        {
+          "name": "Dart",
+          "count": 124,
+          "pct": 10.0
+        }
+      ]
+    },
+    "WebframeHaveWorkedWith": {
+      "n_answered": 999,
+      "items": [
+        {
+          "name": "React",
+          "count": 526,
+          "pct": 52.7
+        },
+        {
+          "name": "Node.js",
+          "count": 515,
+          "pct": 51.6
+        },
+        {
+          "name": "Express",
+          "count": 327,
+          "pct": 32.7
+        },
+        {
+          "name": "Angular",
+          "count": 287,
+          "pct": 28.7
+        },
+        {
+          "name": "Next.js",
+          "count": 264,
+          "pct": 26.4
+        },
+        {
+          "name": "jQuery",
+          "count": 252,
+          "pct": 25.2
+        },
+        {
+          "name": "FastAPI",
+          "count": 232,
+          "pct": 23.2
+        },
+        {
+          "name": "Spring Boot",
+          "count": 224,
+          "pct": 22.4
+        },
+        {
+          "name": "Flask",
+          "count": 203,
+          "pct": 20.3
+        },
+        {
+          "name": "Django",
+          "count": 169,
+          "pct": 16.9
+        },
+        {
+          "name": "ASP.NET Core",
+          "count": 157,
+          "pct": 15.7
+        },
+        {
+          "name": "AngularJS",
+          "count": 137,
+          "pct": 13.7
+        },
+        {
+          "name": "ASP.NET",
+          "count": 133,
+          "pct": 13.3
+        },
+        {
+          "name": "Vue.js",
+          "count": 131,
+          "pct": 13.1
+        },
+        {
+          "name": "WordPress",
+          "count": 103,
+          "pct": 10.3
+        }
+      ]
+    },
+    "DatabaseHaveWorkedWith": {
+      "n_answered": 1022,
+      "items": [
+        {
+          "name": "MySQL",
+          "count": 573,
+          "pct": 56.1
+        },
+        {
+          "name": "PostgreSQL",
+          "count": 553,
+          "pct": 54.1
+        },
+        {
+          "name": "MongoDB",
+          "count": 444,
+          "pct": 43.4
+        },
+        {
+          "name": "Redis",
+          "count": 333,
+          "pct": 32.6
+        },
+        {
+          "name": "SQLite",
+          "count": 297,
+          "pct": 29.1
+        },
+        {
+          "name": "Microsoft SQL Server",
+          "count": 284,
+          "pct": 27.8
+        },
+        {
+          "name": "Elasticsearch",
+          "count": 194,
+          "pct": 19.0
+        },
+        {
+          "name": "MariaDB",
+          "count": 148,
+          "pct": 14.5
+        },
+        {
+          "name": "Dynamodb",
+          "count": 140,
+          "pct": 13.7
+        },
+        {
+          "name": "Oracle",
+          "count": 136,
+          "pct": 13.3
+        },
+        {
+          "name": "Cloud Firestore",
+          "count": 106,
+          "pct": 10.4
+        },
+        {
+          "name": "Firebase Realtime Database",
+          "count": 90,
+          "pct": 8.8
+        },
+        {
+          "name": "Supabase",
+          "count": 83,
+          "pct": 8.1
+        },
+        {
+          "name": "BigQuery",
+          "count": 83,
+          "pct": 8.1
+        },
+        {
+          "name": "Cosmos DB",
+          "count": 62,
+          "pct": 6.1
+        }
+      ]
+    },
+    "PlatformHaveWorkedWith": {
+      "n_answered": 939,
+      "items": [
+        {
+          "name": "Docker",
+          "count": 597,
+          "pct": 63.6
+        },
+        {
+          "name": "npm",
+          "count": 518,
+          "pct": 55.2
+        },
+        {
+          "name": "Amazon Web Services (AWS)",
+          "count": 515,
+          "pct": 54.8
+        },
+        {
+          "name": "Pip",
+          "count": 366,
+          "pct": 39.0
+        },
+        {
+          "name": "Google Cloud",
+          "count": 307,
+          "pct": 32.7
+        },
+        {
+          "name": "Kubernetes",
+          "count": 266,
+          "pct": 28.3
+        },
+        {
+          "name": "Microsoft Azure",
+          "count": 247,
+          "pct": 26.3
+        },
+        {
+          "name": "Firebase",
+          "count": 227,
+          "pct": 24.2
+        },
+        {
+          "name": "Vite",
+          "count": 215,
+          "pct": 22.9
+        },
+        {
+          "name": "Maven (build tool)",
+          "count": 201,
+          "pct": 21.4
+        },
+        {
+          "name": "Homebrew",
+          "count": 195,
+          "pct": 20.8
+        },
+        {
+          "name": "Yarn",
+          "count": 186,
+          "pct": 19.8
+        },
+        {
+          "name": "Gradle",
+          "count": 165,
+          "pct": 17.6
+        },
+        {
+          "name": "Webpack",
+          "count": 159,
+          "pct": 16.9
+        },
+        {
+          "name": "Cloudflare",
+          "count": 149,
+          "pct": 15.9
+        }
+      ]
+    },
+    "LanguageWantToWorkWith": {
+      "n_answered": 1076,
+      "items": [
+        {
+          "name": "Python",
+          "count": 579,
+          "pct": 53.8
+        },
+        {
+          "name": "JavaScript",
+          "count": 515,
+          "pct": 47.9
+        },
+        {
+          "name": "SQL",
+          "count": 457,
+          "pct": 42.5
+        },
+        {
+          "name": "TypeScript",
+          "count": 442,
+          "pct": 41.1
+        },
+        {
+          "name": "Go",
+          "count": 429,
+          "pct": 39.9
+        },
+        {
+          "name": "HTML/CSS",
+          "count": 373,
+          "pct": 34.7
+        },
+        {
+          "name": "Java",
+          "count": 320,
+          "pct": 29.7
+        },
+        {
+          "name": "Rust",
+          "count": 288,
+          "pct": 26.8
+        },
+        {
+          "name": "Bash/Shell (all shells)",
+          "count": 246,
+          "pct": 22.9
+        },
+        {
+          "name": "C++",
+          "count": 184,
+          "pct": 17.1
+        },
+        {
+          "name": "Kotlin",
+          "count": 174,
+          "pct": 16.2
+        },
+        {
+          "name": "C#",
+          "count": 174,
+          "pct": 16.2
+        },
+        {
+          "name": "C",
+          "count": 120,
+          "pct": 11.2
+        },
+        {
+          "name": "Dart",
+          "count": 111,
+          "pct": 10.3
+        },
+        {
+          "name": "PowerShell",
+          "count": 105,
+          "pct": 9.8
+        }
+      ]
+    }
+  },
+  "role_skill_links": [
+    {
+      "role": "Developer, full-stack",
+      "skill": "JavaScript",
+      "count": 377,
+      "pct_of_role": 89.5,
+      "n_role": 421
+    },
+    {
+      "role": "Developer, full-stack",
+      "skill": "HTML/CSS",
+      "count": 332,
+      "pct_of_role": 78.9,
+      "n_role": 421
+    },
+    {
+      "role": "Developer, full-stack",
+      "skill": "SQL",
+      "count": 283,
+      "pct_of_role": 67.2,
+      "n_role": 421
+    },
+    {
+      "role": "Developer, full-stack",
+      "skill": "Python",
+      "count": 199,
+      "pct_of_role": 47.3,
+      "n_role": 421
+    },
+    {
+      "role": "Developer, full-stack",
+      "skill": "TypeScript",
+      "count": 274,
+      "pct_of_role": 65.1,
+      "n_role": 421
+    },
+    {
+      "role": "Developer, full-stack",
+      "skill": "Java",
+      "count": 161,
+      "pct_of_role": 38.2,
+      "n_role": 421
+    },
+    {
+      "role": "Developer, full-stack",
+      "skill": "Bash/Shell (all shells)",
+      "count": 121,
+      "pct_of_role": 28.7,
+      "n_role": 421
+    },
+    {
+      "role": "Developer, full-stack",
+      "skill": "C++",
+      "count": 79,
+      "pct_of_role": 18.8,
+      "n_role": 421
+    },
+    {
+      "role": "Developer, back-end",
+      "skill": "JavaScript",
+      "count": 137,
+      "pct_of_role": 50.9,
+      "n_role": 269
+    },
+    {
+      "role": "Developer, back-end",
+      "skill": "HTML/CSS",
+      "count": 90,
+      "pct_of_role": 33.5,
+      "n_role": 269
+    },
+    {
+      "role": "Developer, back-end",
+      "skill": "SQL",
+      "count": 154,
+      "pct_of_role": 57.2,
+      "n_role": 269
+    },
+    {
+      "role": "Developer, back-end",
+      "skill": "Python",
+      "count": 146,
+      "pct_of_role": 54.3,
+      "n_role": 269
+    },
+    {
+      "role": "Developer, back-end",
+      "skill": "TypeScript",
+      "count": 60,
+      "pct_of_role": 22.3,
+      "n_role": 269
+    },
+    {
+      "role": "Developer, back-end",
+      "skill": "Java",
+      "count": 121,
+      "pct_of_role": 45.0,
+      "n_role": 269
+    },
+    {
+      "role": "Developer, back-end",
+      "skill": "Bash/Shell (all shells)",
+      "count": 93,
+      "pct_of_role": 34.6,
+      "n_role": 269
+    },
+    {
+      "role": "Developer, back-end",
+      "skill": "C++",
+      "count": 42,
+      "pct_of_role": 15.6,
+      "n_role": 269
+    },
+    {
+      "role": "Developer, front-end",
+      "skill": "JavaScript",
+      "count": 85,
+      "pct_of_role": 90.4,
+      "n_role": 94
+    },
+    {
+      "role": "Developer, front-end",
+      "skill": "HTML/CSS",
+      "count": 73,
+      "pct_of_role": 77.7,
+      "n_role": 94
+    },
+    {
+      "role": "Developer, front-end",
+      "skill": "SQL",
+      "count": 24,
+      "pct_of_role": 25.5,
+      "n_role": 94
+    },
+    {
+      "role": "Developer, front-end",
+      "skill": "Python",
+      "count": 18,
+      "pct_of_role": 19.1,
+      "n_role": 94
+    },
+    {
+      "role": "Developer, front-end",
+      "skill": "TypeScript",
+      "count": 67,
+      "pct_of_role": 71.3,
+      "n_role": 94
+    },
+    {
+      "role": "Developer, front-end",
+      "skill": "Java",
+      "count": 17,
+      "pct_of_role": 18.1,
+      "n_role": 94
+    },
+    {
+      "role": "Developer, front-end",
+      "skill": "Bash/Shell (all shells)",
+      "count": 13,
+      "pct_of_role": 13.8,
+      "n_role": 94
+    },
+    {
+      "role": "Developer, front-end",
+      "skill": "C++",
+      "count": 11,
+      "pct_of_role": 11.7,
+      "n_role": 94
+    },
+    {
+      "role": "Developer, mobile",
+      "skill": "JavaScript",
+      "count": 39,
+      "pct_of_role": 43.8,
+      "n_role": 89
+    },
+    {
+      "role": "Developer, mobile",
+      "skill": "HTML/CSS",
+      "count": 24,
+      "pct_of_role": 27.0,
+      "n_role": 89
+    },
+    {
+      "role": "Developer, mobile",
+      "skill": "SQL",
+      "count": 25,
+      "pct_of_role": 28.1,
+      "n_role": 89
+    },
+    {
+      "role": "Developer, mobile",
+      "skill": "Python",
+      "count": 21,
+      "pct_of_role": 23.6,
+      "n_role": 89
+    },
+    {
+      "role": "Developer, mobile",
+      "skill": "TypeScript",
+      "count": 21,
+      "pct_of_role": 23.6,
+      "n_role": 89
+    },
+    {
+      "role": "Developer, mobile",
+      "skill": "Java",
+      "count": 43,
+      "pct_of_role": 48.3,
+      "n_role": 89
+    },
+    {
+      "role": "Developer, mobile",
+      "skill": "Bash/Shell (all shells)",
+      "count": 5,
+      "pct_of_role": 5.6,
+      "n_role": 89
+    },
+    {
+      "role": "Developer, mobile",
+      "skill": "C++",
+      "count": 13,
+      "pct_of_role": 14.6,
+      "n_role": 89
+    },
+    {
+      "role": "Architect, software or solutions",
+      "skill": "JavaScript",
+      "count": 59,
+      "pct_of_role": 69.4,
+      "n_role": 85
+    },
+    {
+      "role": "Architect, software or solutions",
+      "skill": "HTML/CSS",
+      "count": 48,
+      "pct_of_role": 56.5,
+      "n_role": 85
+    },
+    {
+      "role": "Architect, software or solutions",
+      "skill": "SQL",
+      "count": 55,
+      "pct_of_role": 64.7,
+      "n_role": 85
+    },
+    {
+      "role": "Architect, software or solutions",
+      "skill": "Python",
+      "count": 47,
+      "pct_of_role": 55.3,
+      "n_role": 85
+    },
+    {
+      "role": "Architect, software or solutions",
+      "skill": "TypeScript",
+      "count": 44,
+      "pct_of_role": 51.8,
+      "n_role": 85
+    },
+    {
+      "role": "Architect, software or solutions",
+      "skill": "Java",
+      "count": 36,
+      "pct_of_role": 42.4,
+      "n_role": 85
+    },
+    {
+      "role": "Architect, software or solutions",
+      "skill": "Bash/Shell (all shells)",
+      "count": 32,
+      "pct_of_role": 37.6,
+      "n_role": 85
+    },
+    {
+      "role": "Architect, software or solutions",
+      "skill": "C++",
+      "count": 19,
+      "pct_of_role": 22.4,
+      "n_role": 85
+    },
+    {
+      "role": "Developer, desktop or enterprise applications",
+      "skill": "JavaScript",
+      "count": 20,
+      "pct_of_role": 52.6,
+      "n_role": 38
+    },
+    {
+      "role": "Developer, desktop or enterprise applications",
+      "skill": "HTML/CSS",
+      "count": 18,
+      "pct_of_role": 47.4,
+      "n_role": 38
+    },
+    {
+      "role": "Developer, desktop or enterprise applications",
+      "skill": "SQL",
+      "count": 17,
+      "pct_of_role": 44.7,
+      "n_role": 38
+    },
+    {
+      "role": "Developer, desktop or enterprise applications",
+      "skill": "Python",
+      "count": 15,
+      "pct_of_role": 39.5,
+      "n_role": 38
+    },
+    {
+      "role": "Developer, desktop or enterprise applications",
+      "skill": "TypeScript",
+      "count": 9,
+      "pct_of_role": 23.7,
+      "n_role": 38
+    },
+    {
+      "role": "Developer, desktop or enterprise applications",
+      "skill": "Java",
+      "count": 16,
+      "pct_of_role": 42.1,
+      "n_role": 38
+    },
+    {
+      "role": "Developer, desktop or enterprise applications",
+      "skill": "Bash/Shell (all shells)",
+      "count": 15,
+      "pct_of_role": 39.5,
+      "n_role": 38
+    },
+    {
+      "role": "Developer, desktop or enterprise applications",
+      "skill": "C++",
+      "count": 20,
+      "pct_of_role": 52.6,
+      "n_role": 38
+    }
+  ],
+  "roles": [
+    {
+      "role": "Developer, full-stack",
+      "n": 505
+    },
+    {
+      "role": "Developer, back-end",
+      "n": 335
+    },
+    {
+      "role": "Developer, front-end",
+      "n": 121
+    },
+    {
+      "role": "Developer, mobile",
+      "n": 112
+    },
+    {
+      "role": "Architect, software or solutions",
+      "n": 106
+    },
+    {
+      "role": "Developer, desktop or enterprise applications",
+      "n": 46
+    },
+    {
+      "role": "Data engineer",
+      "n": 38
+    },
+    {
+      "role": "AI/ML engineer",
+      "n": 37
+    },
+    {
+      "role": "Engineering manager",
+      "n": 31
+    },
+    {
+      "role": "Developer, embedded applications or devices",
+      "n": 23
+    },
+    {
+      "role": "Other (please specify):",
+      "n": 21
+    },
+    {
+      "role": "DevOps engineer or professional",
+      "n": 21
+    }
+  ],
+  "role_profiles": {
+    "Developer, full-stack": {
+      "n": 505,
+      "education": [
+        {
+          "level": "Bachelor\u2019s degree (B.A., B.S., B.Eng., etc.)",
+          "pct": 73.5
+        },
+        {
+          "level": "Master\u2019s degree (M.A., M.S., M.Eng., MBA, etc.)",
+          "pct": 20.6
+        },
+        {
+          "level": "Some college/university study without earning a degree",
+          "pct": 3.0
+        }
+      ],
+      "LanguageHaveWorkedWith": {
+        "n_answered": 421,
+        "items": [
+          {
+            "name": "JavaScript",
+            "count": 377,
+            "pct": 89.5
+          },
+          {
+            "name": "HTML/CSS",
+            "count": 332,
+            "pct": 78.9
+          },
+          {
+            "name": "SQL",
+            "count": 283,
+            "pct": 67.2
+          },
+          {
+            "name": "TypeScript",
+            "count": 274,
+            "pct": 65.1
+          },
+          {
+            "name": "Python",
+            "count": 199,
+            "pct": 47.3
+          },
+          {
+            "name": "Java",
+            "count": 161,
+            "pct": 38.2
+          }
+        ]
+      },
+      "WebframeHaveWorkedWith": {
+        "n_answered": 389,
+        "items": [
+          {
+            "name": "React",
+            "count": 261,
+            "pct": 67.1
+          },
+          {
+            "name": "Node.js",
+            "count": 246,
+            "pct": 63.2
+          },
+          {
+            "name": "Express",
+            "count": 177,
+            "pct": 45.5
+          },
+          {
+            "name": "Angular",
+            "count": 144,
+            "pct": 37.0
+          },
+          {
+            "name": "Next.js",
+            "count": 138,
+            "pct": 35.5
+          },
+          {
+            "name": "jQuery",
+            "count": 128,
+            "pct": 32.9
+          }
+        ]
+      },
+      "DatabaseHaveWorkedWith": {
+        "n_answered": 385,
+        "items": [
+          {
+            "name": "MySQL",
+            "count": 242,
+            "pct": 62.9
+          },
+          {
+            "name": "PostgreSQL",
+            "count": 211,
+            "pct": 54.8
+          },
+          {
+            "name": "MongoDB",
+            "count": 180,
+            "pct": 46.8
+          },
+          {
+            "name": "Redis",
+            "count": 126,
+            "pct": 32.7
+          },
+          {
+            "name": "Microsoft SQL Server",
+            "count": 124,
+            "pct": 32.2
+          },
+          {
+            "name": "SQLite",
+            "count": 108,
+            "pct": 28.1
+          }
+        ]
+      },
+      "PlatformHaveWorkedWith": {
+        "n_answered": 326,
+        "items": [
+          {
+            "name": "npm",
+            "count": 232,
+            "pct": 71.2
+          },
+          {
+            "name": "Docker",
+            "count": 216,
+            "pct": 66.3
+          },
+          {
+            "name": "Amazon Web Services (AWS)",
+            "count": 182,
+            "pct": 55.8
+          },
+          {
+            "name": "Pip",
+            "count": 117,
+            "pct": 35.9
+          },
+          {
+            "name": "Google Cloud",
+            "count": 114,
+            "pct": 35.0
+          },
+          {
+            "name": "Vite",
+            "count": 113,
+            "pct": 34.7
+          }
+        ]
+      },
+      "salary_by_band_inr": [
+        {
+          "band": "0-2",
+          "n": 57,
+          "median_inr": 500000
+        },
+        {
+          "band": "3-7",
+          "n": 122,
+          "median_inr": 1225000
+        },
+        {
+          "band": "8-14",
+          "n": 71,
+          "median_inr": 2600000
+        },
+        {
+          "band": "15+",
+          "n": 13,
+          "median_inr": null
+        }
+      ]
+    },
+    "Developer, back-end": {
+      "n": 335,
+      "education": [
+        {
+          "level": "Bachelor\u2019s degree (B.A., B.S., B.Eng., etc.)",
+          "pct": 75.5
+        },
+        {
+          "level": "Master\u2019s degree (M.A., M.S., M.Eng., MBA, etc.)",
+          "pct": 20.3
+        },
+        {
+          "level": "Some college/university study without earning a degree",
+          "pct": 1.8
+        }
+      ],
+      "LanguageHaveWorkedWith": {
+        "n_answered": 269,
+        "items": [
+          {
+            "name": "SQL",
+            "count": 154,
+            "pct": 57.2
+          },
+          {
+            "name": "Python",
+            "count": 146,
+            "pct": 54.3
+          },
+          {
+            "name": "JavaScript",
+            "count": 137,
+            "pct": 50.9
+          },
+          {
+            "name": "Java",
+            "count": 121,
+            "pct": 45.0
+          },
+          {
+            "name": "Bash/Shell (all shells)",
+            "count": 93,
+            "pct": 34.6
+          },
+          {
+            "name": "HTML/CSS",
+            "count": 90,
+            "pct": 33.5
+          }
+        ]
+      },
+      "WebframeHaveWorkedWith": {
+        "n_answered": 220,
+        "items": [
+          {
+            "name": "Spring Boot",
+            "count": 74,
+            "pct": 33.6
+          },
+          {
+            "name": "Node.js",
+            "count": 71,
+            "pct": 32.3
+          },
+          {
+            "name": "React",
+            "count": 64,
+            "pct": 29.1
+          },
+          {
+            "name": "FastAPI",
+            "count": 55,
+            "pct": 25.0
+          },
+          {
+            "name": "Flask",
+            "count": 47,
+            "pct": 21.4
+          },
+          {
+            "name": "Django",
+            "count": 44,
+            "pct": 20.0
+          }
+        ]
+      },
+      "DatabaseHaveWorkedWith": {
+        "n_answered": 242,
+        "items": [
+          {
+            "name": "PostgreSQL",
+            "count": 136,
+            "pct": 56.2
+          },
+          {
+            "name": "MySQL",
+            "count": 136,
+            "pct": 56.2
+          },
+          {
+            "name": "MongoDB",
+            "count": 106,
+            "pct": 43.8
+          },
+          {
+            "name": "Redis",
+            "count": 96,
+            "pct": 39.7
+          },
+          {
+            "name": "Elasticsearch",
+            "count": 57,
+            "pct": 23.6
+          },
+          {
+            "name": "SQLite",
+            "count": 46,
+            "pct": 19.0
+          }
+        ]
+      },
+      "PlatformHaveWorkedWith": {
+        "n_answered": 219,
+        "items": [
+          {
+            "name": "Docker",
+            "count": 148,
+            "pct": 67.6
+          },
+          {
+            "name": "Amazon Web Services (AWS)",
+            "count": 121,
+            "pct": 55.3
+          },
+          {
+            "name": "npm",
+            "count": 85,
+            "pct": 38.8
+          },
+          {
+            "name": "Kubernetes",
+            "count": 82,
+            "pct": 37.4
+          },
+          {
+            "name": "Pip",
+            "count": 77,
+            "pct": 35.2
+          },
+          {
+            "name": "Maven (build tool)",
+            "count": 60,
+            "pct": 27.4
+          }
+        ]
+      },
+      "salary_by_band_inr": [
+        {
+          "band": "0-2",
+          "n": 36,
+          "median_inr": 675000
+        },
+        {
+          "band": "3-7",
+          "n": 72,
+          "median_inr": 1500000
+        },
+        {
+          "band": "8-14",
+          "n": 58,
+          "median_inr": 3450000
+        },
+        {
+          "band": "15+",
+          "n": 17,
+          "median_inr": 3600000
+        }
+      ]
+    },
+    "Developer, front-end": {
+      "n": 121,
+      "education": [
+        {
+          "level": "Bachelor\u2019s degree (B.A., B.S., B.Eng., etc.)",
+          "pct": 76.0
+        },
+        {
+          "level": "Master\u2019s degree (M.A., M.S., M.Eng., MBA, etc.)",
+          "pct": 14.0
+        },
+        {
+          "level": "Some college/university study without earning a degree",
+          "pct": 4.1
+        }
+      ],
+      "LanguageHaveWorkedWith": {
+        "n_answered": 94,
+        "items": [
+          {
+            "name": "JavaScript",
+            "count": 85,
+            "pct": 90.4
+          },
+          {
+            "name": "HTML/CSS",
+            "count": 73,
+            "pct": 77.7
+          },
+          {
+            "name": "TypeScript",
+            "count": 67,
+            "pct": 71.3
+          },
+          {
+            "name": "SQL",
+            "count": 24,
+            "pct": 25.5
+          },
+          {
+            "name": "Python",
+            "count": 18,
+            "pct": 19.1
+          },
+          {
+            "name": "Java",
+            "count": 17,
+            "pct": 18.1
+          }
+        ]
+      },
+      "WebframeHaveWorkedWith": {
+        "n_answered": 87,
+        "items": [
+          {
+            "name": "React",
+            "count": 57,
+            "pct": 65.5
+          },
+          {
+            "name": "Node.js",
+            "count": 45,
+            "pct": 51.7
+          },
+          {
+            "name": "Angular",
+            "count": 38,
+            "pct": 43.7
+          },
+          {
+            "name": "Next.js",
+            "count": 28,
+            "pct": 32.2
+          },
+          {
+            "name": "Express",
+            "count": 27,
+            "pct": 31.0
+          },
+          {
+            "name": "jQuery",
+            "count": 13,
+            "pct": 14.9
+          }
+        ]
+      },
+      "DatabaseHaveWorkedWith": {
+        "n_answered": 49,
+        "items": [
+          {
+            "name": "MongoDB",
+            "count": 29,
+            "pct": 59.2
+          },
+          {
+            "name": "MySQL",
+            "count": 26,
+            "pct": 53.1
+          },
+          {
+            "name": "PostgreSQL",
+            "count": 18,
+            "pct": 36.7
+          },
+          {
+            "name": "Cloud Firestore",
+            "count": 8,
+            "pct": 16.3
+          },
+          {
+            "name": "Supabase",
+            "count": 8,
+            "pct": 16.3
+          },
+          {
+            "name": "Redis",
+            "count": 7,
+            "pct": 14.3
+          }
+        ]
+      },
+      "PlatformHaveWorkedWith": {
+        "n_answered": 47,
+        "items": [
+          {
+            "name": "npm",
+            "count": 31,
+            "pct": 66.0
+          },
+          {
+            "name": "Vite",
+            "count": 21,
+            "pct": 44.7
+          },
+          {
+            "name": "Amazon Web Services (AWS)",
+            "count": 20,
+            "pct": 42.6
+          },
+          {
+            "name": "Webpack",
+            "count": 19,
+            "pct": 40.4
+          },
+          {
+            "name": "Docker",
+            "count": 16,
+            "pct": 34.0
+          },
+          {
+            "name": "Yarn",
+            "count": 15,
+            "pct": 31.9
+          }
+        ]
+      },
+      "salary_by_band_inr": [
+        {
+          "band": "0-2",
+          "n": 17,
+          "median_inr": 600000
+        },
+        {
+          "band": "3-7",
+          "n": 22,
+          "median_inr": 900000
+        },
+        {
+          "band": "8-14",
+          "n": 21,
+          "median_inr": 3300000
+        },
+        {
+          "band": "15+",
+          "n": 1,
+          "median_inr": null
+        }
+      ]
+    },
+    "Developer, mobile": {
+      "n": 112,
+      "education": [
+        {
+          "level": "Bachelor\u2019s degree (B.A., B.S., B.Eng., etc.)",
+          "pct": 71.2
+        },
+        {
+          "level": "Master\u2019s degree (M.A., M.S., M.Eng., MBA, etc.)",
+          "pct": 22.5
+        },
+        {
+          "level": "Some college/university study without earning a degree",
+          "pct": 2.7
+        }
+      ],
+      "LanguageHaveWorkedWith": {
+        "n_answered": 89,
+        "items": [
+          {
+            "name": "Kotlin",
+            "count": 49,
+            "pct": 55.1
+          },
+          {
+            "name": "Java",
+            "count": 43,
+            "pct": 48.3
+          },
+          {
+            "name": "Dart",
+            "count": 40,
+            "pct": 44.9
+          },
+          {
+            "name": "JavaScript",
+            "count": 39,
+            "pct": 43.8
+          },
+          {
+            "name": "Swift",
+            "count": 28,
+            "pct": 31.5
+          },
+          {
+            "name": "SQL",
+            "count": 25,
+            "pct": 28.1
+          }
+        ]
+      },
+      "WebframeHaveWorkedWith": {
+        "n_answered": 36,
+        "items": [
+          {
+            "name": "React",
+            "count": 20,
+            "pct": 55.6
+          },
+          {
+            "name": "Node.js",
+            "count": 16,
+            "pct": 44.4
+          },
+          {
+            "name": "Express",
+            "count": 10,
+            "pct": 27.8
+          },
+          {
+            "name": "Next.js",
+            "count": 10,
+            "pct": 27.8
+          },
+          {
+            "name": "jQuery",
+            "count": 7,
+            "pct": 19.4
+          },
+          {
+            "name": "FastAPI",
+            "count": 5,
+            "pct": 13.9
+          }
+        ]
+      },
+      "DatabaseHaveWorkedWith": {
+        "n_answered": 46,
+        "items": [
+          {
+            "name": "SQLite",
+            "count": 35,
+            "pct": 76.1
+          },
+          {
+            "name": "MySQL",
+            "count": 19,
+            "pct": 41.3
+          },
+          {
+            "name": "Cloud Firestore",
+            "count": 17,
+            "pct": 37.0
+          },
+          {
+            "name": "Firebase Realtime Database",
+            "count": 15,
+            "pct": 32.6
+          },
+          {
+            "name": "MongoDB",
+            "count": 13,
+            "pct": 28.3
+          },
+          {
+            "name": "PostgreSQL",
+            "count": 11,
+            "pct": 23.9
+          }
+        ]
+      },
+      "PlatformHaveWorkedWith": {
+        "n_answered": 41,
+        "items": [
+          {
+            "name": "Firebase",
+            "count": 35,
+            "pct": 85.4
+          },
+          {
+            "name": "Google Cloud",
+            "count": 28,
+            "pct": 68.3
+          },
+          {
+            "name": "Gradle",
+            "count": 22,
+            "pct": 53.7
+          },
+          {
+            "name": "npm",
+            "count": 19,
+            "pct": 46.3
+          },
+          {
+            "name": "Docker",
+            "count": 18,
+            "pct": 43.9
+          },
+          {
+            "name": "Amazon Web Services (AWS)",
+            "count": 17,
+            "pct": 41.5
+          }
+        ]
+      },
+      "salary_by_band_inr": [
+        {
+          "band": "0-2",
+          "n": 7,
+          "median_inr": null
+        },
+        {
+          "band": "3-7",
+          "n": 23,
+          "median_inr": 900000
+        },
+        {
+          "band": "8-14",
+          "n": 11,
+          "median_inr": null
+        },
+        {
+          "band": "15+",
+          "n": 1,
+          "median_inr": null
+        }
+      ]
+    },
+    "Architect, software or solutions": {
+      "n": 106,
+      "education": [
+        {
+          "level": "Bachelor\u2019s degree (B.A., B.S., B.Eng., etc.)",
+          "pct": 58.5
+        },
+        {
+          "level": "Master\u2019s degree (M.A., M.S., M.Eng., MBA, etc.)",
+          "pct": 35.8
+        },
+        {
+          "level": "Professional degree (JD, MD, Ph.D, Ed.D, etc.)",
+          "pct": 1.9
+        }
+      ],
+      "LanguageHaveWorkedWith": {
+        "n_answered": 85,
+        "items": [
+          {
+            "name": "JavaScript",
+            "count": 59,
+            "pct": 69.4
+          },
+          {
+            "name": "SQL",
+            "count": 55,
+            "pct": 64.7
+          },
+          {
+            "name": "HTML/CSS",
+            "count": 48,
+            "pct": 56.5
+          },
+          {
+            "name": "Python",
+            "count": 47,
+            "pct": 55.3
+          },
+          {
+            "name": "TypeScript",
+            "count": 44,
+            "pct": 51.8
+          },
+          {
+            "name": "Java",
+            "count": 36,
+            "pct": 42.4
+          }
+        ]
+      },
+      "WebframeHaveWorkedWith": {
+        "n_answered": 67,
+        "items": [
+          {
+            "name": "Node.js",
+            "count": 35,
+            "pct": 52.2
+          },
+          {
+            "name": "Angular",
+            "count": 31,
+            "pct": 46.3
+          },
+          {
+            "name": "ASP.NET Core",
+            "count": 26,
+            "pct": 38.8
+          },
+          {
+            "name": "React",
+            "count": 26,
+            "pct": 38.8
+          },
+          {
+            "name": "jQuery",
+            "count": 22,
+            "pct": 32.8
+          },
+          {
+            "name": "ASP.NET",
+            "count": 20,
+            "pct": 29.9
+          }
+        ]
+      },
+      "DatabaseHaveWorkedWith": {
+        "n_answered": 74,
+        "items": [
+          {
+            "name": "PostgreSQL",
+            "count": 40,
+            "pct": 54.1
+          },
+          {
+            "name": "MySQL",
+            "count": 40,
+            "pct": 54.1
+          },
+          {
+            "name": "MongoDB",
+            "count": 31,
+            "pct": 41.9
+          },
+          {
+            "name": "Redis",
+            "count": 30,
+            "pct": 40.5
+          },
+          {
+            "name": "Microsoft SQL Server",
+            "count": 29,
+            "pct": 39.2
+          },
+          {
+            "name": "SQLite",
+            "count": 28,
+            "pct": 37.8
+          }
+        ]
+      },
+      "PlatformHaveWorkedWith": {
+        "n_answered": 78,
+        "items": [
+          {
+            "name": "Docker",
+            "count": 56,
+            "pct": 71.8
+          },
+          {
+            "name": "Amazon Web Services (AWS)",
+            "count": 48,
+            "pct": 61.5
+          },
+          {
+            "name": "npm",
+            "count": 43,
+            "pct": 55.1
+          },
+          {
+            "name": "Pip",
+            "count": 33,
+            "pct": 42.3
+          },
+          {
+            "name": "Microsoft Azure",
+            "count": 32,
+            "pct": 41.0
+          },
+          {
+            "name": "Kubernetes",
+            "count": 32,
+            "pct": 41.0
+          }
+        ]
+      },
+      "salary_by_band_inr": [
+        {
+          "band": "0-2",
+          "n": 0,
+          "median_inr": null
+        },
+        {
+          "band": "3-7",
+          "n": 5,
+          "median_inr": null
+        },
+        {
+          "band": "8-14",
+          "n": 21,
+          "median_inr": 3600000
+        },
+        {
+          "band": "15+",
+          "n": 22,
+          "median_inr": 4900000
+        }
+      ]
+    },
+    "Developer, desktop or enterprise applications": {
+      "n": 46,
+      "education": [
+        {
+          "level": "Bachelor\u2019s degree (B.A., B.S., B.Eng., etc.)",
+          "pct": 67.4
+        },
+        {
+          "level": "Master\u2019s degree (M.A., M.S., M.Eng., MBA, etc.)",
+          "pct": 26.1
+        },
+        {
+          "level": "Professional degree (JD, MD, Ph.D, Ed.D, etc.)",
+          "pct": 4.3
+        }
+      ],
+      "LanguageHaveWorkedWith": {
+        "n_answered": 38,
+        "items": [
+          {
+            "name": "JavaScript",
+            "count": 20,
+            "pct": 52.6
+          },
+          {
+            "name": "C++",
+            "count": 20,
+            "pct": 52.6
+          },
+          {
+            "name": "HTML/CSS",
+            "count": 18,
+            "pct": 47.4
+          },
+          {
+            "name": "SQL",
+            "count": 17,
+            "pct": 44.7
+          },
+          {
+            "name": "Java",
+            "count": 16,
+            "pct": 42.1
+          },
+          {
+            "name": "Bash/Shell (all shells)",
+            "count": 15,
+            "pct": 39.5
+          }
+        ]
+      },
+      "WebframeHaveWorkedWith": {
+        "n_answered": 28,
+        "items": [
+          {
+            "name": "Node.js",
+            "count": 14,
+            "pct": 50.0
+          },
+          {
+            "name": "React",
+            "count": 12,
+            "pct": 42.9
+          },
+          {
+            "name": "jQuery",
+            "count": 7,
+            "pct": 25.0
+          },
+          {
+            "name": "ASP.NET",
+            "count": 7,
+            "pct": 25.0
+          },
+          {
+            "name": "Spring Boot",
+            "count": 7,
+            "pct": 25.0
+          },
+          {
+            "name": "ASP.NET Core",
+            "count": 6,
+            "pct": 21.4
+          }
+        ]
+      },
+      "DatabaseHaveWorkedWith": {
+        "n_answered": 26,
+        "items": [
+          {
+            "name": "PostgreSQL",
+            "count": 13,
+            "pct": 50.0
+          },
+          {
+            "name": "Microsoft SQL Server",
+            "count": 12,
+            "pct": 46.2
+          },
+          {
+            "name": "MySQL",
+            "count": 9,
+            "pct": 34.6
+          },
+          {
+            "name": "SQLite",
+            "count": 9,
+            "pct": 34.6
+          },
+          {
+            "name": "Oracle",
+            "count": 8,
+            "pct": 30.8
+          },
+          {
+            "name": "Redis",
+            "count": 5,
+            "pct": 19.2
+          }
+        ]
+      },
+      "PlatformHaveWorkedWith": {
+        "n_answered": 27,
+        "items": [
+          {
+            "name": "Docker",
+            "count": 14,
+            "pct": 51.9
+          },
+          {
+            "name": "npm",
+            "count": 12,
+            "pct": 44.4
+          },
+          {
+            "name": "Pip",
+            "count": 8,
+            "pct": 29.6
+          },
+          {
+            "name": "NuGet",
+            "count": 7,
+            "pct": 25.9
+          },
+          {
+            "name": "MSBuild",
+            "count": 7,
+            "pct": 25.9
+          },
+          {
+            "name": "Maven (build tool)",
+            "count": 7,
+            "pct": 25.9
+          }
+        ]
+      },
+      "salary_by_band_inr": [
+        {
+          "band": "0-2",
+          "n": 6,
+          "median_inr": null
+        },
+        {
+          "band": "3-7",
+          "n": 7,
+          "median_inr": null
+        },
+        {
+          "band": "8-14",
+          "n": 10,
+          "median_inr": null
+        },
+        {
+          "band": "15+",
+          "n": 4,
+          "median_inr": null
+        }
+      ]
+    },
+    "Data engineer": {
+      "n": 38,
+      "education": [
+        {
+          "level": "Bachelor\u2019s degree (B.A., B.S., B.Eng., etc.)",
+          "pct": 71.1
+        },
+        {
+          "level": "Master\u2019s degree (M.A., M.S., M.Eng., MBA, etc.)",
+          "pct": 28.9
+        }
+      ],
+      "LanguageHaveWorkedWith": {
+        "n_answered": 33,
+        "items": [
+          {
+            "name": "Python",
+            "count": 31,
+            "pct": 93.9
+          },
+          {
+            "name": "SQL",
+            "count": 27,
+            "pct": 81.8
+          },
+          {
+            "name": "Bash/Shell (all shells)",
+            "count": 14,
+            "pct": 42.4
+          },
+          {
+            "name": "JavaScript",
+            "count": 10,
+            "pct": 30.3
+          },
+          {
+            "name": "HTML/CSS",
+            "count": 10,
+            "pct": 30.3
+          },
+          {
+            "name": "Java",
+            "count": 10,
+            "pct": 30.3
+          }
+        ]
+      },
+      "WebframeHaveWorkedWith": {
+        "n_answered": 22,
+        "items": [
+          {
+            "name": "FastAPI",
+            "count": 10,
+            "pct": 45.5
+          },
+          {
+            "name": "Django",
+            "count": 8,
+            "pct": 36.4
+          },
+          {
+            "name": "Flask",
+            "count": 7,
+            "pct": 31.8
+          },
+          {
+            "name": "React",
+            "count": 7,
+            "pct": 31.8
+          },
+          {
+            "name": "Node.js",
+            "count": 5,
+            "pct": 22.7
+          },
+          {
+            "name": "Express",
+            "count": 4,
+            "pct": 18.2
+          }
+        ]
+      },
+      "DatabaseHaveWorkedWith": {
+        "n_answered": 33,
+        "items": [
+          {
+            "name": "PostgreSQL",
+            "count": 19,
+            "pct": 57.6
+          },
+          {
+            "name": "Microsoft SQL Server",
+            "count": 15,
+            "pct": 45.5
+          },
+          {
+            "name": "MySQL",
+            "count": 11,
+            "pct": 33.3
+          },
+          {
+            "name": "Databricks SQL",
+            "count": 11,
+            "pct": 33.3
+          },
+          {
+            "name": "SQLite",
+            "count": 11,
+            "pct": 33.3
+          },
+          {
+            "name": "BigQuery",
+            "count": 7,
+            "pct": 21.2
+          }
+        ]
+      },
+      "PlatformHaveWorkedWith": {
+        "n_answered": 31,
+        "items": [
+          {
+            "name": "Pip",
+            "count": 18,
+            "pct": 58.1
+          },
+          {
+            "name": "Amazon Web Services (AWS)",
+            "count": 15,
+            "pct": 48.4
+          },
+          {
+            "name": "Docker",
+            "count": 15,
+            "pct": 48.4
+          },
+          {
+            "name": "Microsoft Azure",
+            "count": 12,
+            "pct": 38.7
+          },
+          {
+            "name": "Maven (build tool)",
+            "count": 10,
+            "pct": 32.3
+          },
+          {
+            "name": "npm",
+            "count": 9,
+            "pct": 29.0
+          }
+        ]
+      },
+      "salary_by_band_inr": [
+        {
+          "band": "0-2",
+          "n": 6,
+          "median_inr": null
+        },
+        {
+          "band": "3-7",
+          "n": 7,
+          "median_inr": null
+        },
+        {
+          "band": "8-14",
+          "n": 9,
+          "median_inr": null
+        },
+        {
+          "band": "15+",
+          "n": 2,
+          "median_inr": null
+        }
+      ]
+    },
+    "AI/ML engineer": {
+      "n": 37,
+      "education": [
+        {
+          "level": "Bachelor\u2019s degree (B.A., B.S., B.Eng., etc.)",
+          "pct": 56.8
+        },
+        {
+          "level": "Master\u2019s degree (M.A., M.S., M.Eng., MBA, etc.)",
+          "pct": 32.4
+        },
+        {
+          "level": "Other (please specify):",
+          "pct": 5.4
+        }
+      ],
+      "LanguageHaveWorkedWith": {
+        "n_answered": 28,
+        "items": [
+          {
+            "name": "Python",
+            "count": 27,
+            "pct": 96.4
+          },
+          {
+            "name": "JavaScript",
+            "count": 19,
+            "pct": 67.9
+          },
+          {
+            "name": "SQL",
+            "count": 15,
+            "pct": 53.6
+          },
+          {
+            "name": "HTML/CSS",
+            "count": 13,
+            "pct": 46.4
+          },
+          {
+            "name": "TypeScript",
+            "count": 11,
+            "pct": 39.3
+          },
+          {
+            "name": "Bash/Shell (all shells)",
+            "count": 10,
+            "pct": 35.7
+          }
+        ]
+      },
+      "WebframeHaveWorkedWith": {
+        "n_answered": 26,
+        "items": [
+          {
+            "name": "FastAPI",
+            "count": 18,
+            "pct": 69.2
+          },
+          {
+            "name": "React",
+            "count": 12,
+            "pct": 46.2
+          },
+          {
+            "name": "Node.js",
+            "count": 9,
+            "pct": 34.6
+          },
+          {
+            "name": "Flask",
+            "count": 9,
+            "pct": 34.6
+          },
+          {
+            "name": "Angular",
+            "count": 7,
+            "pct": 26.9
+          },
+          {
+            "name": "Next.js",
+            "count": 7,
+            "pct": 26.9
+          }
+        ]
+      },
+      "DatabaseHaveWorkedWith": {
+        "n_answered": 25,
+        "items": [
+          {
+            "name": "MySQL",
+            "count": 16,
+            "pct": 64.0
+          },
+          {
+            "name": "MongoDB",
+            "count": 14,
+            "pct": 56.0
+          },
+          {
+            "name": "PostgreSQL",
+            "count": 13,
+            "pct": 52.0
+          },
+          {
+            "name": "SQLite",
+            "count": 11,
+            "pct": 44.0
+          },
+          {
+            "name": "Microsoft SQL Server",
+            "count": 10,
+            "pct": 40.0
+          },
+          {
+            "name": "Oracle",
+            "count": 7,
+            "pct": 28.0
+          }
+        ]
+      },
+      "PlatformHaveWorkedWith": {
+        "n_answered": 26,
+        "items": [
+          {
+            "name": "Pip",
+            "count": 19,
+            "pct": 73.1
+          },
+          {
+            "name": "Docker",
+            "count": 15,
+            "pct": 57.7
+          },
+          {
+            "name": "Amazon Web Services (AWS)",
+            "count": 14,
+            "pct": 53.8
+          },
+          {
+            "name": "npm",
+            "count": 12,
+            "pct": 46.2
+          },
+          {
+            "name": "Google Cloud",
+            "count": 12,
+            "pct": 46.2
+          },
+          {
+            "name": "Microsoft Azure",
+            "count": 10,
+            "pct": 38.5
+          }
+        ]
+      },
+      "salary_by_band_inr": [
+        {
+          "band": "0-2",
+          "n": 4,
+          "median_inr": null
+        },
+        {
+          "band": "3-7",
+          "n": 9,
+          "median_inr": null
+        },
+        {
+          "band": "8-14",
+          "n": 2,
+          "median_inr": null
+        },
+        {
+          "band": "15+",
+          "n": 1,
+          "median_inr": null
+        }
+      ]
+    }
+  }
+}

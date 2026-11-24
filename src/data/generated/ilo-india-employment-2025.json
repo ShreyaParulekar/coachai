@@ -1,0 +1,127 @@
+{
+  "year": 2025,
+  "unit": "thousands of employed persons",
+  "total": 476557.1,
+  "sections": [
+    {
+      "code": "A",
+      "name": "Agriculture, forestry and fishing",
+      "sector": "Agriculture",
+      "employed_thousands": 197860.2
+    },
+    {
+      "code": "B",
+      "name": "Mining and quarrying",
+      "sector": "Industry",
+      "employed_thousands": 1401.0
+    },
+    {
+      "code": "C",
+      "name": "Manufacturing",
+      "sector": "Industry",
+      "employed_thousands": 59533.1
+    },
+    {
+      "code": "D",
+      "name": "Electricity, gas, steam and air conditioning",
+      "sector": "Industry",
+      "employed_thousands": 1589.1
+    },
+    {
+      "code": "E",
+      "name": "Water supply, sewerage and waste management",
+      "sector": "Industry",
+      "employed_thousands": 1769.6
+    },
+    {
+      "code": "F",
+      "name": "Construction",
+      "sector": "Industry",
+      "employed_thousands": 56210.6
+    },
+    {
+      "code": "G",
+      "name": "Wholesale and retail trade; repair of vehicles",
+      "sector": "Services",
+      "employed_thousands": 53168.8
+    },
+    {
+      "code": "H",
+      "name": "Transportation and storage",
+      "sector": "Services",
+      "employed_thousands": 21913.8
+    },
+    {
+      "code": "I",
+      "name": "Accommodation and food services",
+      "sector": "Services",
+      "employed_thousands": 10868.6
+    },
+    {
+      "code": "J",
+      "name": "Information and communication",
+      "sector": "Services",
+      "employed_thousands": 6746.0
+    },
+    {
+      "code": "K",
+      "name": "Financial and insurance activities",
+      "sector": "Services",
+      "employed_thousands": 5918.0
+    },
+    {
+      "code": "L",
+      "name": "Real estate activities",
+      "sector": "Services",
+      "employed_thousands": 1204.6
+    },
+    {
+      "code": "M",
+      "name": "Professional, scientific and technical activities",
+      "sector": "Services",
+      "employed_thousands": 4342.5
+    },
+    {
+      "code": "N",
+      "name": "Administrative and support services",
+      "sector": "Services",
+      "employed_thousands": 5700.6
+    },
+    {
+      "code": "O",
+      "name": "Public administration and defence",
+      "sector": "Services",
+      "employed_thousands": 7127.3
+    },
+    {
+      "code": "P",
+      "name": "Education",
+      "sector": "Services",
+      "employed_thousands": 16313.6
+    },
+    {
+      "code": "Q",
+      "name": "Human health and social work",
+      "sector": "Services",
+      "employed_thousands": 7828.2
+    },
+    {
+      "code": "R",
+      "name": "Arts, entertainment and recreation",
+      "sector": "Services",
+      "employed_thousands": 1507.0
+    },
+    {
+      "code": "S",
+      "name": "Other service activities",
+      "sector": "Services",
+      "employed_thousands": 9063.5
+    },
+    {
+      "code": "T",
+      "name": "Households as employers",
+      "sector": "Services",
+      "employed_thousands": 6490.9
+    }
+  ]
+}

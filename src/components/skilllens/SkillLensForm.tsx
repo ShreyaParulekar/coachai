@@ -3,7 +3,9 @@
 import { CheckCircle2, Sparkles } from "lucide-react";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { z } from "zod";
+import { matchTrack } from "@/data/careers";
 import { Button } from "@/components/ui/Button";
+import { SkillAssessment } from "./SkillAssessment";
 import { cn } from "@/lib/cn";
 
 export const SKILLLENS_STORAGE_KEY = "coachai:skilllens:input";
@@ -183,9 +185,11 @@ export function SkillLensForm() {
             </p>
             <p className="text-[15px] leading-relaxed text-fg-soft">
               <strong className="font-medium text-fg">{saved.currentRole}</strong> →{" "}
-              <strong className="font-medium text-fg">{saved.targetRole}</strong>. AI-powered skill analysis is being
-              connected and will be available in an upcoming release. Your details are saved only in this browser, so
-              you won&apos;t need to enter them again.
+              <strong className="font-medium text-fg">{saved.targetRole}</strong>.{" "}
+              {matchTrack(saved.targetRole)
+                ? "Next, rate each skill and answer four short scenario questions so SkillLens can analyse your readiness."
+                : "Your report will be based on your entered skills and self-reported information."}{" "}
+              Your details are saved only in this browser.
             </p>
             <ul className="flex flex-wrap gap-2" aria-label="Your skills">
               {saved.skills.map((s) => (
@@ -197,6 +201,18 @@ export function SkillLensForm() {
           </div>
         ) : null}
       </div>
+
+      {saved ? (
+        <SkillAssessment
+          key={JSON.stringify(saved)}
+          input={saved}
+          onReset={() => {
+            setSaved(null);
+            formRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+            (formRef.current?.elements.namedItem("targetRole") as HTMLInputElement | null)?.focus();
+          }}
+        />
+      ) : null}
     </div>
   );
 }

@@ -13,13 +13,26 @@
 
 ## Routes
 
-| Route                | Status                                     |
-| -------------------- | ------------------------------------------ |
-| `/`                  | Foundation hero; full rebuild in M2        |
-| `/about`             | Placeholder; rebuild in M2                 |
-| `/skilllens`         | Placeholder; landing in M2, analysis in M4 |
-| `/industry-insights` | Placeholder; M5                            |
-| `/entrance-roadmap`  | Placeholder; M6                            |
+| Route                               | What it does                                                                   |
+| ----------------------------------- | ------------------------------------------------------------------------------ |
+| `/`, `/about`                       | Landing and about pages                                                        |
+| `/skilllens`                        | Details form, skill self-rating, scenario questions and the readiness report   |
+| `/industry-insights`                | Industry explorer, six source-cited charts, role explorer, written insights    |
+| `/entrance-roadmap`                 | Exam search, filters, save and compare; college explorer                       |
+| `/entrance-roadmap/exams/[slug]`    | Eligibility, pattern, syllabus, dates, fees, selection, participating colleges |
+| `/entrance-roadmap/colleges/[slug]` | Courses, accepted exams and admission criteria                                 |
+| `POST /api/skilllens/analyze`       | Validates answers, scores them, adds an optional AI explanation                |
+| `GET /api/health/supabase`          | Supabase connectivity check                                                    |
+
+## Data layer
+
+- `src/data/*.ts` holds typed, source-cited records (`sources.ts`, `exams.ts`, `colleges.ts`, `careers.ts`). Fields that could not be verified are left out and named in `unavailable`, and the UI shows an explicit unavailable state.
+- `src/data/generated/*.json` is produced by `scripts/data/` from public datasets (see [DATA_SOURCES.md](DATA_SOURCES.md)).
+- `supabase/migrations/` mirrors this shape in Postgres with RLS. The app works fully from the bundled files; Supabase is used only to store anonymous SkillLens results when `SUPABASE_SERVICE_ROLE_KEY` is set.
+
+## SkillLens and AI
+
+Scores are computed by fixed rules in `src/lib/skilllens/score.ts` (self-rating sets each skill's level; a scenario answer moves it 40% towards right or wrong; readiness is the weight-averaged level). When an AI key is configured, `src/lib/ai/provider.ts` asks the provider in `AI_PROVIDER` (Gemini, Groq, OpenRouter or OpenAI) to explain the result in plain language. The AI never changes the scores and is given only the computed facts. Any AI failure or invalid output falls back to the rules-based summary.
 
 ## Principles
 
@@ -31,3 +44,7 @@
 ## Rendering
 
 `cacheComponents` and `partialPrefetching` are enabled (the Next.js 16 defaults from `create-next-app`). Pages are static by default. The navbar reads `usePathname()` and is wrapped in `<Suspense>` in the root layout, so future dynamic routes do not block prerendering.
+
+## Industry Insights market layer
+
+`src/data/market/` sits beside `src/data/industry.ts`: taxonomy roles (SkillLens `careerTaxonomy`, 30 industries / 96 specializations / 10 sub-specializations / 423 roles) map through `ROLE_MAPPINGS` to ISCO-08/ESCO classifications and to normalized `MetricRecord`s. `resolveCareerMarket(roleId)` is the only path from role to statistics and returns explicit `role | industry | proxy | none` states per metric. The UI (`CareerExplorer` via `RolePicker`, `CareerIntelligence`, `CompareCareers`, `MarketTrends`) renders those states verbatim — no client-side statistic computation. Selection state lives in `InsightsExperience` and mirrors to `?role=<roleId>`.

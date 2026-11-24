@@ -1,0 +1,361 @@
+/** Every factual record in Coach AI points to one or more of these sources. */
+export type SourceKind = "official" | "dataset" | "statistics";
+
+export type Source = {
+  id: string;
+  title: string;
+  publisher: string;
+  url: string;
+  kind: SourceKind;
+  /** ISO date the page or file was last read for this project. */
+  retrieved: string;
+  /** Publication or release date stated by the publisher, when given. */
+  published?: string;
+  geography?: string;
+  methodology?: string;
+  license?: string;
+};
+
+export const RETRIEVED_ON = "2026-11-05";
+
+const sourceList = [
+  {
+    id: "jee-main-2027-ib",
+    title: "JEE (Main) 2027 Information Bulletin",
+    publisher: "National Testing Agency (NTA)",
+    url: "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    published: "2026-10-24",
+    geography: "India",
+  },
+  {
+    id: "jee-main-site",
+    title: "JEE (Main) official website",
+    publisher: "National Testing Agency (NTA)",
+    url: "https://jeemain.nta.nic.in/",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    geography: "India",
+  },
+  {
+    id: "jee-adv-site",
+    title: "JEE (Advanced) official website",
+    publisher: "Joint Admission Board, IITs",
+    url: "https://jeeadv.ac.in/",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    geography: "India",
+  },
+  {
+    id: "neet-ug-2026-ib",
+    title: "NEET (UG) 2026 Information Bulletin",
+    publisher: "National Testing Agency (NTA)",
+    url: "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    published: "2026-02-23",
+    geography: "India",
+  },
+  {
+    id: "neet-site",
+    title: "NEET (UG) official website",
+    publisher: "National Testing Agency (NTA)",
+    url: "https://neet.nta.nic.in/",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    geography: "India",
+  },
+  {
+    id: "cuet-ug-2026-ib",
+    title: "CUET (UG) 2026 Information Bulletin",
+    publisher: "National Testing Agency (NTA)",
+    url: "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/01/202601031633478370.pdf",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    published: "2026-01-03",
+    geography: "India",
+  },
+  {
+    id: "cuet-site",
+    title: "CUET (UG) official website",
+    publisher: "National Testing Agency (NTA)",
+    url: "https://cuet.nta.nic.in/",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    geography: "India",
+  },
+  {
+    id: "uceed-2027-brochure",
+    title: "UCEED 2027 Information Brochure",
+    publisher: "IIT Bombay",
+    url: "https://www.uceed.iitb.ac.in/2027/assets/downloads/docs/UCEED2027_Information_Brochure.pdf",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    geography: "India",
+  },
+  {
+    id: "uceed-2027-site",
+    title: "UCEED 2027 official website",
+    publisher: "IIT Bombay",
+    url: "https://www.uceed.iitb.ac.in/2027/",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    geography: "India",
+  },
+  {
+    id: "ceed-2027-brochure",
+    title: "CEED 2027 Information Brochure",
+    publisher: "IIT Bombay",
+    url: "https://www.ceed.iitb.ac.in/2027/downloads/CEED2027_Brochure.pdf",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    geography: "India",
+  },
+  {
+    id: "ceed-2027-site",
+    title: "CEED 2027 official website",
+    publisher: "IIT Bombay",
+    url: "https://www.ceed.iitb.ac.in/2027/",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    geography: "India",
+  },
+  {
+    id: "niftee-2027-ib",
+    title: "NIFT Entrance Examination 2027 Information Bulletin",
+    publisher: "National Testing Agency (NTA) for NIFT",
+    url: "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/10/202610161124929715.pdf",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    published: "2026-10-16",
+    geography: "India",
+  },
+  {
+    id: "nift-2027-prospectus",
+    title: "NIFT Admission Prospectus 2027",
+    publisher: "National Institute of Fashion Technology",
+    url: "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/10/20261021961583779.pdf",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    geography: "India",
+  },
+  {
+    id: "nift-admissions",
+    title: "NIFT Admissions",
+    publisher: "National Institute of Fashion Technology",
+    url: "https://nift.ac.in/admissions",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    geography: "India",
+  },
+  {
+    id: "clat-2027-press",
+    title: "CLAT 2027 Press Release",
+    publisher: "Consortium of National Law Universities",
+    url: "https://consortiumofnlus.ac.in/clat-2027/notifications/Press_Release_CLAT_2027.pdf",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    published: "2026-07-22",
+    geography: "India",
+  },
+  {
+    id: "clat-site",
+    title: "Consortium of National Law Universities",
+    publisher: "Consortium of National Law Universities",
+    url: "https://consortiumofnlus.ac.in/",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    geography: "India",
+  },
+  {
+    id: "gate-2027-dates",
+    title: "GATE 2027 Important Dates",
+    publisher: "IIT Madras (Organising Institute, GATE 2027)",
+    url: "https://gate2027.iitm.ac.in/important_dates",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    geography: "India",
+  },
+  {
+    id: "gate-2027-eligibility",
+    title: "GATE 2027 Eligibility Criteria",
+    publisher: "IIT Madras (Organising Institute, GATE 2027)",
+    url: "https://gate2027.iitm.ac.in/eligibility_criteria",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    geography: "India",
+  },
+  {
+    id: "cat-site",
+    title: "Common Admission Test (CAT) official website",
+    publisher: "Indian Institutes of Management",
+    url: "https://iimcat.ac.in/",
+    kind: "official",
+    retrieved: RETRIEVED_ON,
+    geography: "India",
+  },
+  {
+    id: "so-2025",
+    title: "Stack Overflow Developer Survey 2025 (public results)",
+    publisher: "Stack Overflow",
+    url: "https://survey.stackoverflow.co/2025/",
+    kind: "dataset",
+    retrieved: RETRIEVED_ON,
+    published: "2025-07",
+    geography: "India and global (self-reported, online survey)",
+    methodology:
+      "Online survey fielded 29 May to 23 June 2025; 49,009 valid responses from 177 countries. Coach AI uses respondents who are developers by profession and employed; India n = 1,512. Not a random sample of the labour market.",
+    license: "Open Database License (ODbL) 1.0",
+  },
+  {
+    id: "ilostat-plfs",
+    title: "ILOSTAT: Employment by sex and economic activity (thousands), India",
+    publisher: "International Labour Organization (from India's Periodic Labour Force Survey microdata)",
+    url: "https://sdmx.ilo.org/rest/data/ILO,DF_EMP_TEMP_SEX_ECO_NB,1.0/IND.A..SEX_T.?startPeriod=2023&format=csv",
+    kind: "statistics",
+    retrieved: RETRIEVED_ON,
+    geography: "India, all persons",
+    methodology:
+      "Annual employment estimates in thousands, classified by ISIC Rev.4 section, processed by the ILO from PLFS microdata. Latest year available: 2025.",
+    license: "ILOSTAT terms of use (attribution)",
+  },
+  {
+    id: "worldbank-services",
+    title: "World Bank WDI: Employment in services (% of total employment), India",
+    publisher: "World Bank (modelled ILO estimate)",
+    url: "https://data.worldbank.org/indicator/SL.SRV.EMPL.ZS?locations=IN",
+    kind: "statistics",
+    retrieved: RETRIEVED_ON,
+    geography: "India",
+    methodology: "Modelled ILO estimate, share of total employment.",
+    license: "CC BY 4.0",
+  },
+  {
+    id: "worldbank-unemployment",
+    title: "World Bank WDI: Unemployment, total (% of total labour force), India",
+    publisher: "World Bank (modelled ILO estimate)",
+    url: "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=IN",
+    kind: "statistics",
+    retrieved: RETRIEVED_ON,
+    geography: "India",
+    methodology: "Modelled ILO estimate of the unemployment rate.",
+    license: "CC BY 4.0",
+  },
+  {
+    id: "ilostat-occupation",
+    title: "ILOSTAT: Employment by sex and occupation (thousands), India — ISCO-08 major groups",
+    publisher: "International Labour Organization (Labour Force Statistics)",
+    url: "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_SEX_OCU_NB_A",
+    kind: "statistics",
+    retrieved: "2026-11-22",
+    geography: "India, all persons",
+    methodology:
+      "Annual employment estimates in thousands by ISCO-08 major group (1-digit), ILO Labour Force Statistics modelled/compiled series. Major-group granularity only — not unit-level occupations.",
+    license: "ILOSTAT terms of use (attribution)",
+  },
+  {
+    id: "ilostat-sector-employment",
+    title: "ILOSTAT: Employment by economic activity (ISIC Rev.4 sections), multi-country",
+    publisher: "International Labour Organization (Labour Force Statistics)",
+    url: "https://sdmx.ilo.org/rest/data/ILO,DF_EMP_TEMP_SEX_ECO_NB,1.0",
+    kind: "statistics",
+    retrieved: "2026-11-23",
+    geography: "India, United States, United Kingdom, Germany, Japan, France, Brazil, Australia, South Korea, Indonesia, Nigeria",
+    methodology:
+      "Annual employment estimates in thousands by ISIC Rev.4 section, processed by the ILO from national labour force surveys (India: PLFS). Major-section granularity — industry classification, not occupation. Reference periods vary by country (e.g. Japan ends 2023, Nigeria starts 2024); Canada and South Africa publish no section breakdown in this dataflow.",
+    license: "ILOSTAT terms of use (attribution)",
+  },
+  {
+    id: "ilostat-occupation-groups",
+    title: "ILOSTAT: Employment by occupation (ISCO-08 major groups), multi-country",
+    publisher: "International Labour Organization (Labour Force Statistics)",
+    url: "https://sdmx.ilo.org/rest/data/ILO,DF_EMP_TEMP_SEX_OCU_NB,1.0",
+    kind: "statistics",
+    retrieved: "2026-11-23",
+    geography: "India, United States, United Kingdom, Germany, Japan, France, Brazil, Australia, South Korea, Indonesia, Nigeria",
+    methodology:
+      "Annual employment estimates in thousands by ISCO-08 major group (1-digit), processed by the ILO from national labour force surveys. Occupational-group level — not unit-level occupations. Reference periods vary by country.",
+    license: "ILOSTAT terms of use (attribution)",
+  },
+  {
+    id: "worldbank-agriculture",
+    title: "World Bank WDI: Employment in agriculture (% of total employment), multi-country",
+    publisher: "World Bank (modelled ILO estimate)",
+    url: "https://data.worldbank.org/indicator/SL.AGR.EMPL.ZS",
+    kind: "statistics",
+    retrieved: "2026-11-23",
+    geography: "14 economies incl. India, US, China, Japan, Germany, UK, France, Brazil, Canada, Australia, South Korea, Indonesia, Nigeria, South Africa",
+    methodology: "Modelled ILO estimate, share of total employment; annual observations 2010–2025.",
+    license: "CC BY 4.0",
+  },
+  {
+    id: "worldbank-industry",
+    title: "World Bank WDI: Employment in industry (% of total employment), multi-country",
+    publisher: "World Bank (modelled ILO estimate)",
+    url: "https://data.worldbank.org/indicator/SL.IND.EMPL.ZS",
+    kind: "statistics",
+    retrieved: "2026-11-23",
+    geography: "14 economies incl. India, US, China, Japan, Germany, UK, France, Brazil, Canada, Australia, South Korea, Indonesia, Nigeria, South Africa",
+    methodology: "Modelled ILO estimate, share of total employment; annual observations 2010–2025.",
+    license: "CC BY 4.0",
+  },
+  {
+    id: "worldbank-lfpr",
+    title: "World Bank WDI: Labour force participation rate, total (% of population ages 15+), multi-country",
+    publisher: "World Bank (modelled ILO estimate)",
+    url: "https://data.worldbank.org/indicator/SL.TLF.CACT.ZS",
+    kind: "statistics",
+    retrieved: "2026-11-23",
+    geography: "14 economies incl. India, US, China, Japan, Germany, UK, France, Brazil, Canada, Australia, South Korea, Indonesia, Nigeria, South Africa",
+    methodology: "Modelled ILO estimate of labour force participation; annual observations 2010–2025.",
+    license: "CC BY 4.0",
+  },
+  {
+    id: "worldbank-youth-unemployment",
+    title: "World Bank WDI: Unemployment rate, youth total (% of youth labour force), multi-country",
+    publisher: "World Bank (modelled ILO estimate)",
+    url: "https://data.worldbank.org/indicator/SL.UEM.1524.ZS",
+    kind: "statistics",
+    retrieved: "2026-11-23",
+    geography: "14 economies incl. India, US, China, Japan, Germany, UK, France, Brazil, Canada, Australia, South Korea, Indonesia, Nigeria, South Africa",
+    methodology: "Modelled ILO estimate of youth (ages 15–24) unemployment as a share of the youth labour force; annual observations 2010–2025.",
+    license: "CC BY 4.0",
+  },
+  {
+    id: "esco-classification",
+    title: "ESCO classification (occupations linked to ISCO-08 groups)",
+    publisher: "European Commission, DG EMPL",
+    url: "https://esco.ec.europa.eu/",
+    kind: "dataset",
+    retrieved: RETRIEVED_ON,
+    published: "2024-07",
+    geography: "EU labour market; ISCO-08 aligned",
+    methodology:
+      "ESCO v1.2 occupations carry ISCO-08 group links used here only to verify occupational classification codes. ESCO is a skills/occupations vocabulary, not a labour-market statistics source.",
+    license: "CC BY 4.0",
+  },
+  {
+    id: "jooble-hiring",
+    title: "Jooble job search API — India posting counts by role title",
+    publisher: "Jooble.org",
+    url: "https://jooble.org/api/about",
+    kind: "dataset",
+    retrieved: "2026-11-24",
+    geography: "India",
+    methodology:
+      "For each career role, the role title is sent as a keyword query with location=India; totalCount is the number of postings matching that query at fetch time. Posting volume at one aggregator — NOT total vacancies, employment or a hiring rate; counts depend on query phrasing and aggregator coverage.",
+    license: "Jooble API terms (licensed job-search aggregation)",
+  },
+] as const satisfies readonly Source[];
+
+export type SourceId = (typeof sourceList)[number]["id"];
+
+export const sources: Record<SourceId, Source> = Object.fromEntries(sourceList.map((s) => [s.id, s])) as Record<
+  SourceId,
+  Source
+>;
+
+export function getSources(ids: readonly SourceId[]): Source[] {
+  return ids.map((id) => sources[id]);
+}

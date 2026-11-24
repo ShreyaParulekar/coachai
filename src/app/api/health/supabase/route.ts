@@ -7,16 +7,9 @@ export async function GET() {
   try {
     const supabase = await createClient();
 
-    const { error } = await supabase
-      .from("supabase_health_check")
-      .select("id")
-      .limit(1);
+    const { error } = await supabase.from("supabase_health_check").select("id").limit(1);
 
-    if (
-      error &&
-      error.code !== "42P01" &&
-      error.code !== "PGRST205"
-    ) {
+    if (error && error.code !== "42P01" && error.code !== "PGRST205") {
       throw error;
     }
 
@@ -27,9 +20,6 @@ export async function GET() {
   } catch (error) {
     console.error("Supabase connection error:", error);
 
-    return NextResponse.json(
-      { connected: false, message: "Supabase connection failed." },
-      { status: 500 }
-    );
+    return NextResponse.json({ connected: false, message: "Supabase connection failed." }, { status: 500 });
   }
 }

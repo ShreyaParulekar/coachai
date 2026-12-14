@@ -8,7 +8,9 @@ Coach AI brings three student-focused tools together in one place: skill assessm
 
 Students often need to consult multiple sources to understand which skills to develop, what different industries expect, and which entrance exams may align with their goals. Coach AI is designed to make this exploration more structured by combining these resources in one platform.
 
-The interface was originally designed in Framer and later rebuilt with Next.js.
+## Design & Development Process
+
+The initial visual design and interface were created in **Framer**. After establishing the visual direction and page layouts, the project was brought into the local development environment, where the implementation was edited, refined, and extended directly in code. The current application uses Next.js, React, and the rest of the stack listed below. This workflow allowed the project to move from a visual prototype into a locally developed application while keeping the original design direction as its starting point.
 
 ## Features
 
@@ -35,6 +37,10 @@ Helps students explore Indian entrance examinations and plan their preparation.
 - Eligibility criteria and important dates
 - Personalised preparation plans
 - Information linked to official sources
+
+## Data Coverage & Limitations
+
+Coach AI includes structured, source-referenced data for its industry and entrance-exam experiences, but the dataset is currently **limited in breadth**. A large, comprehensive dataset covering every industry, role, institution, and entrance examination has not yet been added. As a result, the available options and comparisons represent the data currently included in the project, not an exhaustive catalogue. Expanding and regularly validating this dataset is an important area for future development.
 
 ## Tech Stack
 

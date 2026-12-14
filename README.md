@@ -1,85 +1,151 @@
 # Coach AI
 
-AI-assisted career guidance for students. Coach AI has three modules:
+**An AI-assisted career guidance platform that helps students explore their skills, understand career opportunities, and plan their higher-education journey.**
 
-- **SkillLens**: skill assessment, priority skill gaps, a learning roadmap, and course and project recommendations.
-- **Industry Insights**: industries and roles, India/global comparisons, verified market data and charts.
-- **Entrance Roadmap**: Indian entrance exams, official eligibility and dates, and personalised preparation plans.
+Coach AI brings three student-focused tools together in one place: skill assessment, industry exploration, and entrance-exam planning.
 
-The visual design comes from the original Framer site (https://funky-tone-933560.framer.app/), rebuilt in Next.js.
+## About the Project
 
-## Tech stack
+Students often need to consult multiple sources to understand which skills to develop, what different industries expect, and which entrance exams may align with their goals. Coach AI is designed to make this exploration more structured by combining these resources in one platform.
 
-Next.js 16 (App Router, Cache Components) · React 19 · TypeScript · Tailwind CSS v4 · Motion · Zod · Highcharts · Supabase · Vitest + Testing Library. See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md).
+The interface was originally designed in Framer and later rebuilt with Next.js.
 
-## Getting started
+## Features
 
-Requires Node.js 22+.
+### SkillLens
+Helps students assess their skills and identify areas to improve.
+
+- Skill assessment and prioritised skill gaps
+- Personalised learning roadmap
+- Course and project recommendations
+- Plain-language assessment report
+
+### Industry Insights
+Helps students explore industries and career roles using structured information and visualisations.
+
+- Industry and role exploration
+- India and global market comparisons
+- Market data visualisations and charts
+- Referenced data sources
+
+### Entrance Roadmap
+Helps students explore Indian entrance examinations and plan their preparation.
+
+- Entrance exam and college exploration
+- Eligibility criteria and important dates
+- Personalised preparation plans
+- Information linked to official sources
+
+## Tech Stack
+
+| Category | Technologies |
+| --- | --- |
+| Framework | Next.js 16 (App Router, Cache Components) |
+| UI | React 19, TypeScript |
+| Styling | Tailwind CSS v4 |
+| Animation | Motion |
+| Validation | Zod |
+| Data visualisation | Highcharts |
+| Backend and database | Supabase |
+| Testing | Vitest, Testing Library |
+
+For architecture and data implementation details, see [Architecture](docs/ARCHITECTURE.md) and [Data Sources](docs/DATA_SOURCES.md).
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 22+
+- npm
+
+### Installation
+
+Clone the repository and install dependencies:
 
 ```bash
+git clone https://github.com/ShreyaParulekar/coachai.git
+cd coachai
 npm ci
-cp .env.example .env.local   # optional: every variable has a working fallback
-npm run dev                  # http://localhost:3000
 ```
 
-## Environment variables
+Create a local environment file:
 
-All optional; see [.env.example](.env.example).
+```bash
+cp .env.example .env.local
+```
 
-| Variable                                                                 | Where       | Purpose                                                    |
-| ------------------------------------------------------------------------ | ----------- | ---------------------------------------------------------- |
-| `NEXT_PUBLIC_SITE_URL`                                                   | public      | Canonical URL for metadata and sitemap                     |
-| `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`              | public      | Supabase project (read-only under RLS)                     |
-| `SUPABASE_SERVICE_ROLE_KEY`                                              | server only | Stores anonymous SkillLens results                         |
-| `AI_PROVIDER`, `AI_MODEL`                                                | server only | `gemini`, `groq`, `openrouter` or `openai`; model override |
-| `GEMINI_API_KEY`, `GROQ_API_KEY`, `OPENROUTER_API_KEY`, `OPENAI_API_KEY` | server only | Key for the selected provider                              |
+Start the development server:
 
-Without an AI key, SkillLens still produces the full report; only the plain-language explanation comes from rules instead of AI.
+```bash
+npm run dev
+```
 
-## Database (Supabase)
+Open [http://localhost:3000](http://localhost:3000).
 
-Migrations live in `supabase/migrations/`. With the [Supabase CLI](https://supabase.com/docs/guides/cli):
+Environment variables are optional for the documented fallback experience. See [.env.example](.env.example) for the available configuration.
+
+## Environment Variables
+
+| Variable | Purpose |
+| --- | --- |
+| `NEXT_PUBLIC_SITE_URL` | Canonical URL for metadata and sitemap |
+| `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase project connection |
+| `SUPABASE_SERVICE_ROLE_KEY` | Server-side storage for anonymous SkillLens reports |
+| `AI_PROVIDER`, `AI_MODEL` | Selects the AI provider and optional model override |
+| `GEMINI_API_KEY`, `GROQ_API_KEY`, `OPENROUTER_API_KEY`, `OPENAI_API_KEY` | API key for the selected AI provider |
+
+Without an AI API key, SkillLens still generates a report; its plain-language explanation uses the rules-based fallback.
+
+Keep secrets in your local environment file. **Never commit API keys or `.env` files.**
+
+## Database Setup
+
+Supabase migrations are stored in `supabase/migrations/`.
+
+Using the [Supabase CLI](https://supabase.com/docs/guides/cli):
 
 ```bash
 supabase link --project-ref <your-project-ref>
 supabase db push
 ```
 
-Or paste the SQL file into the Supabase SQL editor. The migration creates reference tables (`sources`, `exams`, `colleges`, `college_programmes`, `programme_exams`, `record_sources`) with public read-only RLS, and `skilllens_reports`, which only the server can write.
+You can also run the migration SQL through the Supabase SQL Editor. The migrations create reference tables with public read-only access policies and a `skilllens_reports` table that is writable only by the server.
 
-## Scripts
+## Available Scripts
 
-| Script                                    | Purpose                                       |
-| ----------------------------------------- | --------------------------------------------- |
-| `npm run dev`                             | Start the dev server                          |
-| `npm run build` / `npm start`             | Production build and serve                    |
-| `npm run lint`                            | ESLint (Next.js core-web-vitals + TypeScript) |
-| `npm run typecheck`                       | Generate route types and run `tsc`            |
-| `npm test`                                | Unit tests (Vitest, jsdom)                    |
-| `npm run format` / `npm run format:check` | Prettier (with Tailwind class sorting)        |
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build |
+| `npm start` | Serve the production build |
+| `npm run lint` | Run ESLint |
+| `npm run typecheck` | Generate route types and run TypeScript checks |
+| `npm test` | Run unit tests |
+| `npm run format` | Format files with Prettier |
+| `npm run format:check` | Check formatting |
 
-CI (`.github/workflows/ci.yml`) runs lint, typecheck, format check, tests and build on every pull request.
+The GitHub Actions workflow runs linting, type checking, formatting checks, tests, and a production build on pull requests.
 
-## Project structure
+## Project Structure
 
-```
+```text
 src/
-  app/                 routes (App Router), metadata, icons, robots, sitemap
+  app/                 Routes, metadata, icons, robots, sitemap
   components/
     layout/            Navbar, Footer, Logo
-    ui/                Button, Badge, Card, Container, SectionHeader, GlowOrbs, Starfield
-    skilllens/         form, assessment and report
-    industry/          charts, chart grid, industry and role explorers
-    entrance/          exam and college explorers, key dates, save buttons
-    data/              source list
-  data/                typed, source-cited records and generated datasets
-  lib/                 env schema, AI provider, SkillLens scoring, entrance helpers, Supabase clients
-supabase/migrations/   database schema and RLS
-scripts/data/          dataset processing scripts
-docs/                  architecture, design system and data sources
-tests/                 cross-cutting tests
+    ui/                Reusable interface components
+    skilllens/         Skill assessment and reports
+    industry/          Industry and role exploration
+    entrance/          Exam and college exploration
+    data/              Data-related components
+  data/                Typed, source-cited records and datasets
+  lib/                 Environment, AI, scoring, and Supabase logic
+supabase/migrations/   Database schema and row-level security
+scripts/data/          Dataset processing scripts
+docs/                  Architecture, design system, and data sources
+tests/                 Automated tests
 ```
 
-## Workflow
+## Development Workflow
 
-Work happens on feature branches. Changes reach `main` only through reviewed pull requests. Never commit `.env*` files or secrets.
+Development follows a feature-branch workflow. Changes are merged into `main` through reviewed pull requests. Do not commit environment files or secrets.
